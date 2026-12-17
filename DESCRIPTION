@@ -1,5 +1,5 @@
 Package: globals
-Version: 0.20.0
+Version: 0.21.0
 Depends: R (>= 3.1.2)
 Imports: codetools
 Title: Identify Global Objects in R Expressions
@@ -23,12 +23,12 @@ Encoding: UTF-8
 URL: https://globals.futureverse.org,
         https://github.com/futureverse/globals
 BugReports: https://github.com/futureverse/globals/issues
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2026-10-11 19:38:28 UTC; hb
+Packaged: 2026-12-17 03:46:40 UTC; hb
 Author: Henrik Bengtsson [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0002-7579-5165>),
   Davis Vaughan [ctb] (ORCID: <https://orcid.org/0000-0003-4777-038X>)
 Maintainer: Henrik Bengtsson <henrikb@braju.com>
 Repository: CRAN
-Date/Publication: 2026-10-11 20:40:02 UTC
+Date/Publication: 2026-12-17 06:00:08 UTC
